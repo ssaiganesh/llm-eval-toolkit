@@ -1,0 +1,6 @@
+[
+ {"id":"capital","prompt":"What is the capital of France?","expected":"Paris","checks":[{"type":"exact"}]},
+ {"id":"math","prompt":"What is 2+2?","expected":"4","checks":[{"type":"exact"}]},
+ {"id":"json-person","prompt":"Return JSON with name and age","checks":[{"type":"json_schema","schema":{"type":"object","required":["name","age"],"properties":{"name":{"type":"string"},"age":{"type":"integer"}}}}]},
+ {"id":"summary","prompt":"Summarise: cats sleep for most of the day","checks":[{"type":"keyword","keywords":["cats","sleep"]},{"type":"max_length","limit":60}]}
+]
