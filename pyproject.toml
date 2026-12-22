@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "llm-eval-toolkit"
+version = "0.1.0"
+description = "Dependency-free CLI to evaluate LLM outputs"
+requires-python = ">=3.9"
+[project.scripts]
+llm-eval = "llm_eval_toolkit.cli:main"
